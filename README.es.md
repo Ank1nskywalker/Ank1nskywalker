@@ -12,7 +12,7 @@ Trabajo con organizaciones del sector público y financiero de Uruguay, Argentin
 
 | Repositorio | Contenido |
 |---|---|
-| **[Tools](https://github.com/Ank1nskywalker/Tools)** | Herramientas open source de threat intelligence y hunting. Incluye **Obi Wan**, una herramienta de protección de marca y caza de phishing (dominios parecidos, páginas en plataformas de hosting, repos de GitHub y apps falsas). |
+| **[Tools](https://github.com/Ank1nskywalker/Tools)** | Herramientas open source de threat intelligence y hunting. Incluye **Obi Wan** (protección de marca y caza de phishing: dominios parecidos, páginas en plataformas de hosting, repos de GitHub y apps falsas) y **SOC Analyzer** (análisis de registros, mapeo a MITRE ATT&CK, enriquecimiento con threat intelligence e informe de incidente). |
 
 ### 🎤 Charlas y plantillas
 
